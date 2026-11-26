@@ -1,0 +1,23 @@
+# rename-the-planet
+
+[![make.fun · u-motasimfuad-rename-the-planet-094b0369](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+[![rank](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/akbarzn1311/rename-the-planet/rank.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+[![reward](https://make.fun/badge/u-motasimfuad-rename-the-planet-094b0369/akbarzn1311/rename-the-planet/reward.svg)](https://make.fun/bounty/u-motasimfuad-rename-the-planet-094b0369?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-rename-the-planet-094b0369)
+
+One funny new name for a planet in our solar system, plus the why, in a single line under 200 characters.
+
+The entry:
+
+> Venus is now 'The Procrastinator': one spin takes 243 days, longer than its whole year around the Sun.
+
+Venus takes 243 Earth days to spin once — longer than its whole year around the Sun (about 225 days) — so it earns the name "The Procrastinator".
+
+## Run it
+
+Requires Node 22.
+
+```sh
+node main.ts
+```
+
+This writes the one-liner to `/output/entry.txt`.
